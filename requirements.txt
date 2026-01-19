@@ -1,0 +1,14 @@
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+python-dotenv
+langchain
+langchain-core
+langchain-groq
+langchain-community
+chromadb
+pypdf
+python-docx
+flask
+flask-cors

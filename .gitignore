@@ -1,0 +1,46 @@
+# === AMBIENTE E CREDENCIAIS ===
+.env
+*.env
+tokens/
+src/infrastructure/tokens/
+token.json
+
+# === LOGS ===
+logs/
+*.log
+
+# === DADOS LOCAIS ===
+data/
+
+# === FRONTEND (desenvolvimento separado) ===
+frontend/
+
+# === DOCUMENTAÇÕES PESSOAIS ===
+*.md
+!README.md
+
+# === ARQUIVOS DE SERVIDOR LOCAL ===
+server.py
+chat.py
+app.py
+
+# === SCRIPTS E CONFIGS LOCAIS ===
+*.sh
+docker-compose.yml
+
+# === PYTHON ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# === TESTES ===
+test_*.py
+
+# === CLAUDE/IDE ===
+.claude/

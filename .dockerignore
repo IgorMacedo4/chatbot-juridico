@@ -1,0 +1,61 @@
+# Arquivos que NÃO devem ser copiados para o container
+# Isso reduz o tamanho da imagem e melhora a segurança
+
+# Ambientes virtuais Python
+venv/
+env/
+ENV/
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Arquivos de ambiente (contém senhas/tokens)
+# IMPORTANTE: Nunca inclua .env no container!
+.env
+.env.local
+.env.*.local
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Logs locais (serão criados dentro do container)
+logs/
+*.log
+
+# Docker files
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# Documentação
+*.md
+README.md
+doc_dev.md
+LESSONS_LEARNED.md
+UPGRADE_FASE2.md
+
+# IDE e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+
+# Tokens do Google (serão montados via volume)
+src/infrastructure/tokens/token.json
+
+# Data local (CSV podem ser montados via volume se necessário)
+data/*.csv
